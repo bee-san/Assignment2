@@ -1,5 +1,7 @@
 # COMP105 Assignment 2: Higher order functions
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 # Assessment Number 2
 Weighting 25%
 Assignment Date Circulated 9th November 2017
